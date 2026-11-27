@@ -1,7 +1,7 @@
 ## Hi there 👋, I'm metallaxis
 
-I like computer programming in C++, C and Java and i enjoy physics.
-I am learning the nix programming language to make a custom full NixOS setup.
+I like computer programming in C++, C and Java and i enjoy physics.<br>
+You can find my NixOS configuration files [here](https://gitea.metallaxis.net/metallaxis/dotfiles).
 
 ## Additional Information:
 
